@@ -1,4 +1,4 @@
-# 🧪 Practical 8: MongoDB CRUD Operations using Node.js & Express
+# MongoDB CRUD Operations using Node.js & Express
 
 ## 🎯 Objective
 
