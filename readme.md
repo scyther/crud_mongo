@@ -21,6 +21,7 @@ By the end of this lab, students will be able to:
 
 * Node.js and npm installed
 * MongoDB installed and running (local or Atlas)
+* Postman or any API testing tool
 * Express + MongoDB connection
 
 ---
